@@ -226,7 +226,7 @@ package_libpulse-git() {
   )
   license=(LGPL)
   backup=(etc/pulse/client.conf)
-  provides=(libpulse)
+  provides+=(libpulse)
   conflicts=(libpulse)
 
   mv libpulse/* "$pkgdir"
