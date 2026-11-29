@@ -1,0 +1,5 @@
+src/
+pkg/
+pulseaudio/
+*.pkg.tar.*
+0001-*.patch
